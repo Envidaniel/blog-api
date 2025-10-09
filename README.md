@@ -1,6 +1,6 @@
 Blog API
 
-A RESTful API for a blog, built with Node.js, Express, Prisma ORM, and PostgreSQL (via Docker). Secure authentication with JWT, pagination, and enhanced security (Helmet, rate-limiting). Allows creating, reading, updating, and deleting posts, with access restricted to authenticated users.
+A RESTful API for a blog, built with Node.js, Express, Prisma ORM,vitest, and PostgreSQL (via Docker). Secure authentication with JWT, pagination, and enhanced security (Helmet, rate-limiting). Allows creating, reading, updating, and deleting posts, with access restricted to authenticated users.
 
 Features
 

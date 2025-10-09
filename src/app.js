@@ -27,3 +27,6 @@ app.get('/api/protected', verifyToken, (req, res) => {
 });
 
 app.listen(port, () => console.log(`Blog API live sur http://localhost:${port}`));
+
+
+module.exports = {app};
